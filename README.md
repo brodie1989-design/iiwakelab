@@ -1,4 +1,4 @@
-# 言い訳ラボ (iiwakelab) — WFH Excuse Generator
+# 言い訳ラボ (iiwakelab) — 自宅勤務 言い訳 生成ツール
 
 在宅勤務(WFH)の理由文をカテゴリ × トーンで瞬時に生成するフルクライアント SPA です。
 履歴・お気に入り・設定は **すべてブラウザの localStorage に保存** され、外部送信は発生しません。

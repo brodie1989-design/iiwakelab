@@ -113,6 +113,19 @@ export function AppShell() {
         <p className="mt-1">
           ※ 生成内容はユーモア・参考用途です。実際の業務連絡での使用は自己責任でお願いします。
         </p>
+        <nav className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+          <a href="#/about" className="text-slate-600 hover:text-brand-600 hover:underline">
+            このサイトについて
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href="#/privacy" className="text-slate-600 hover:text-brand-600 hover:underline">
+            プライバシーポリシー
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href="#/terms" className="text-slate-600 hover:text-brand-600 hover:underline">
+            利用規約
+          </a>
+        </nav>
       </footer>
 
       <ToastHost />
